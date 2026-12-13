@@ -1,0 +1,33 @@
+# 3 aceptadores, 1 proponentes, semilla 1
+    0.2 ms  cliente -> P0  peticion v0
+    1.1 ms  ENVIA      P0 -> A1  prepare   n=0 valor=None
+    2.3 ms  ENVIA      P0 -> A2  prepare   n=0 valor=None
+    2.3 ms  ENVIA      P0 -> A3  prepare   n=0 valor=None
+   11.9 ms  ENTREGA    P0 -> A1  prepare   n=0 valor=None
+   12.7 ms  ENVIA      A1 -> P0  promise   n=0 valor=None
+   14.1 ms  ENTREGA    P0 -> A3  prepare   n=0 valor=None
+   14.1 ms  ENTREGA    P0 -> A2  prepare   n=0 valor=None
+   14.6 ms  ENVIA      A3 -> P0  promise   n=0 valor=None
+   14.7 ms  ENVIA      A2 -> P0  promise   n=0 valor=None
+   24.0 ms  ENTREGA    A1 -> P0  promise   n=0 valor=None
+   26.2 ms  ENTREGA    A3 -> P0  promise   n=0 valor=None
+   26.2 ms  ENTREGA    A2 -> P0  promise   n=0 valor=None
+   26.4 ms  ENVIA      P0 -> A1  accept    n=0 valor=v0
+   26.4 ms  ENVIA      P0 -> A2  accept    n=0 valor=v0
+   26.4 ms  ENVIA      P0 -> A3  accept    n=0 valor=v0
+   36.8 ms  ENTREGA    P0 -> A3  accept    n=0 valor=v0
+   37.2 ms  ENVIA      A3 -> P0  accepted  n=0 valor=v0
+   37.3 ms  ENVIA      A3 -> L1  accepted  n=0 valor=v0
+   37.7 ms  ENTREGA    P0 -> A1  accept    n=0 valor=v0
+   38.0 ms  ENVIA      A1 -> P0  accepted  n=0 valor=v0
+   38.1 ms  ENVIA      A1 -> L1  accepted  n=0 valor=v0
+   38.3 ms  ENTREGA    P0 -> A2  accept    n=0 valor=v0
+   38.7 ms  ENVIA      A2 -> P0  accepted  n=0 valor=v0
+   38.8 ms  ENVIA      A2 -> L1  accepted  n=0 valor=v0
+   48.2 ms  ENTREGA    A3 -> P0  accepted  n=0 valor=v0
+   49.4 ms  ENTREGA    A2 -> P0  accepted  n=0 valor=v0
+   49.4 ms  ENTREGA    A1 -> P0  accepted  n=0 valor=v0
+   49.4 ms  ENTREGA    A3 -> L1  accepted  n=0 valor=v0
+   50.5 ms  ENTREGA    A1 -> L1  accepted  n=0 valor=v0
+   50.6 ms  ENTREGA    A2 -> L1  accepted  n=0 valor=v0
+   51.2 ms  APRENDE   L1 el valor v0 (propuesta n=0)

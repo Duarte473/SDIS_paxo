@@ -1,0 +1,1172 @@
+[
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 1,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 51.93,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00013685226440429688,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 2,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 51.35,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00016450881958007812,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 3,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 51.12,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00012183189392089844,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 4,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 49.23,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00012493133544921875,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 5,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 52.77,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.0001575946807861328,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 6,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 49.64,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00012540817260742188,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 7,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 48.54,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00014400482177734375,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 8,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 49.58,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.000125885009765625,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 9,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 51.21,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00019097328186035156,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 10,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 53.26,
+  "msgs_sent": 15,
+  "msgs_delivered": 15,
+  "msgs_by_type": {
+   "prepare": 3,
+   "promise": 3,
+   "accept": 3,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00017833709716796875,
+    "value": "v0"
+   }
+  ],
+  "config": "Baseline"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 1,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 50.26,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00017976760864257812,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 2,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 50.8,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00016427040100097656,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 3,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 52.23,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00014138221740722656,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 4,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 50.65,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00014138221740722656,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 5,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 51.53,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00014090538024902344,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 6,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 50.54,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00013303756713867188,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 7,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 49.74,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.0001361370086669922,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 8,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 50.15,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00013184547424316406,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 9,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 50.56,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.0001327991485595703,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 5,
+  "proposers": 1,
+  "learners": 1,
+  "seed": 10,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 51.21,
+  "msgs_sent": 25,
+  "msgs_delivered": 25,
+  "msgs_by_type": {
+   "prepare": 5,
+   "promise": 5,
+   "accept": 5,
+   "accepted": 10
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00015211105346679688,
+    "value": "v0"
+   }
+  ],
+  "config": "Escenario 1"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 1,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 59.19,
+  "msgs_sent": 24,
+  "msgs_delivered": 24,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v1"
+  ],
+  "learned_values": [
+   "v1"
+  ],
+  "safety_ok": true,
+  "winner_value": "v1",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.001817941665649414,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.004195451736450195,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 2,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 52.29,
+  "msgs_sent": 30,
+  "msgs_delivered": 30,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 12
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.0001742839813232422,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.02887892723083496,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 3,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 57.37,
+  "msgs_sent": 24,
+  "msgs_delivered": 24,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v1"
+  ],
+  "learned_values": [
+   "v1"
+  ],
+  "safety_ok": true,
+  "winner_value": "v1",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.0001919269561767578,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.007304191589355469,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 4,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 56.53,
+  "msgs_sent": 24,
+  "msgs_delivered": 24,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v1"
+  ],
+  "learned_values": [
+   "v1"
+  ],
+  "safety_ok": true,
+  "winner_value": "v1",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00013828277587890625,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.007272243499755859,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 5,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 66.82,
+  "msgs_sent": 24,
+  "msgs_delivered": 24,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v1"
+  ],
+  "learned_values": [
+   "v1"
+  ],
+  "safety_ok": true,
+  "winner_value": "v1",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00016736984252929688,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.018804550170898438,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 6,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 73.25,
+  "msgs_sent": 26,
+  "msgs_delivered": 26,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 8
+  },
+  "chosen_values": [
+   "v0"
+  ],
+  "learned_values": [
+   "v0"
+  ],
+  "safety_ok": true,
+  "winner_value": "v0",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00019550323486328125,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.023936033248901367,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 7,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 58.13,
+  "msgs_sent": 24,
+  "msgs_delivered": 24,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v1"
+  ],
+  "learned_values": [
+   "v1"
+  ],
+  "safety_ok": true,
+  "winner_value": "v1",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00014090538024902344,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.009886980056762695,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 8,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 56.9,
+  "msgs_sent": 24,
+  "msgs_delivered": 24,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v1"
+  ],
+  "learned_values": [
+   "v1"
+  ],
+  "safety_ok": true,
+  "winner_value": "v1",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.0001494884490966797,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.006908893585205078,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 9,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 61.99,
+  "msgs_sent": 24,
+  "msgs_delivered": 24,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v1"
+  ],
+  "learned_values": [
+   "v1"
+  ],
+  "safety_ok": true,
+  "winner_value": "v1",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.0001304149627685547,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.01400136947631836,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ },
+ {
+  "acceptors": 3,
+  "proposers": 2,
+  "learners": 1,
+  "seed": 10,
+  "delay_ms": 10.0,
+  "jitter_ms": 2.0,
+  "decided": true,
+  "decision_time_ms": 67.48,
+  "msgs_sent": 24,
+  "msgs_delivered": 24,
+  "msgs_by_type": {
+   "prepare": 6,
+   "promise": 6,
+   "accept": 6,
+   "accepted": 6
+  },
+  "chosen_values": [
+   "v1"
+  ],
+  "learned_values": [
+   "v1"
+  ],
+  "safety_ok": true,
+  "winner_value": "v1",
+  "proposers_reaching_phase2": [
+   0,
+   1
+  ],
+  "requests": [
+   {
+    "proposer": 0,
+    "t": 0.00016045570373535156,
+    "value": "v0"
+   },
+   {
+    "proposer": 1,
+    "t": 0.017256498336791992,
+    "value": "v1"
+   }
+  ],
+  "config": "Escenario 2"
+ }
+]

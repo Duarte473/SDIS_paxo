@@ -1,0 +1,89 @@
+System starting...
+Logger started
+0-Proposer started
+1-Acceptor started
+2-Acceptor started
+3-Acceptor started
+4-Acceptor started
+5-Acceptor started
+6-TimedLearner started
+  Process 0-Proposer received message from None: System Configuration: [0]-[1, 2, 3, 4, 5]-[6]
+  Process 1-Acceptor received message from None: System Configuration: [0]-[1, 2, 3, 4, 5]-[6]
+  Process 2-Acceptor received message from None: System Configuration: [0]-[1, 2, 3, 4, 5]-[6]
+  Process 3-Acceptor received message from None: System Configuration: [0]-[1, 2, 3, 4, 5]-[6]
+  Process 4-Acceptor received message from None: System Configuration: [0]-[1, 2, 3, 4, 5]-[6]
+  Process 5-Acceptor received message from None: System Configuration: [0]-[1, 2, 3, 4, 5]-[6]
+  Process 6-TimedLearner received message from None: System Configuration: [0]-[1, 2, 3, 4, 5]-[6]
+System waiting for mailbox to go inactive...
+  Process 0-Proposer received message from None: Client Request: v0
+*** Process 0 creating proposal with Number 0, Instance 1
+Process 0-Proposer sending message to 1: Prepare: Proposal[N-0, I-1, None]
+Process 0-Proposer sending message to 2: Prepare: Proposal[N-0, I-1, None]
+Process 0-Proposer sending message to 3: Prepare: Proposal[N-0, I-1, None]
+Process 0-Proposer sending message to 4: Prepare: Proposal[N-0, I-1, None]
+Process 0-Proposer sending message to 5: Prepare: Proposal[N-0, I-1, None]
+  Process 4-Acceptor received message from 0: Prepare: Proposal[N-0, I-1, None]
+  Process 1-Acceptor received message from 0: Prepare: Proposal[N-0, I-1, None]
+Process 4-Acceptor sending message to 0: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+  Process 2-Acceptor received message from 0: Prepare: Proposal[N-0, I-1, None]
+Process 1-Acceptor sending message to 0: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+Process 2-Acceptor sending message to 0: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+  Process 5-Acceptor received message from 0: Prepare: Proposal[N-0, I-1, None]
+Process 5-Acceptor sending message to 0: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+  Process 3-Acceptor received message from 0: Prepare: Proposal[N-0, I-1, None]
+Process 3-Acceptor sending message to 0: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+  Process 0-Proposer received message from 2: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+  Process 0-Proposer received message from 1: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+  Process 0-Proposer received message from 4: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+Process 0-Proposer sending message to 1: Accept: Proposal[N-0, I-1, v0]
+Process 0-Proposer sending message to 2: Accept: Proposal[N-0, I-1, v0]
+Process 0-Proposer sending message to 3: Accept: Proposal[N-0, I-1, v0]
+Process 0-Proposer sending message to 4: Accept: Proposal[N-0, I-1, v0]
+Process 0-Proposer sending message to 5: Accept: Proposal[N-0, I-1, v0]
+  Process 0-Proposer received message from 3: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+  Process 0-Proposer received message from 5: Prepare Response: Proposal[N-0, I-1, None], Proposal[N--1, I-None, None]
+  Process 4-Acceptor received message from 0: Accept: Proposal[N-0, I-1, v0]
+  Process 3-Acceptor received message from 0: Accept: Proposal[N-0, I-1, v0]
+Process 4-Acceptor sending message to 0: Accept Response: Proposal[N-0, I-1, v0]
+Process 3-Acceptor sending message to 0: Accept Response: Proposal[N-0, I-1, v0]
+Process 3-Acceptor sending message to 6: Accept Response: Proposal[N-0, I-1, v0]
+Process 4-Acceptor sending message to 6: Accept Response: Proposal[N-0, I-1, v0]
+  Process 2-Acceptor received message from 0: Accept: Proposal[N-0, I-1, v0]
+Process 2-Acceptor sending message to 0: Accept Response: Proposal[N-0, I-1, v0]
+Process 2-Acceptor sending message to 6: Accept Response: Proposal[N-0, I-1, v0]
+  Process 5-Acceptor received message from 0: Accept: Proposal[N-0, I-1, v0]
+Process 5-Acceptor sending message to 0: Accept Response: Proposal[N-0, I-1, v0]
+  Process 1-Acceptor received message from 0: Accept: Proposal[N-0, I-1, v0]
+Process 1-Acceptor sending message to 0: Accept Response: Proposal[N-0, I-1, v0]
+Process 5-Acceptor sending message to 6: Accept Response: Proposal[N-0, I-1, v0]
+Process 1-Acceptor sending message to 6: Accept Response: Proposal[N-0, I-1, v0]
+  Process 0-Proposer received message from 2: Accept Response: Proposal[N-0, I-1, v0]
+  Process 0-Proposer received message from 3: Accept Response: Proposal[N-0, I-1, v0]
+  Process 0-Proposer received message from 4: Accept Response: Proposal[N-0, I-1, v0]
+  Process 6-TimedLearner received message from 2: Accept Response: Proposal[N-0, I-1, v0]
+  Process 0-Proposer received message from 1: Accept Response: Proposal[N-0, I-1, v0]
+  Process 6-TimedLearner received message from 3: Accept Response: Proposal[N-0, I-1, v0]
+  Process 6-TimedLearner received message from 4: Accept Response: Proposal[N-0, I-1, v0]
+*** 6 logging result for instance 1: v0
+  Process 6-TimedLearner received message from 1: Accept Response: Proposal[N-0, I-1, v0]
+  Process 6-TimedLearner received message from 5: Accept Response: Proposal[N-0, I-1, v0]
+  Process 0-Proposer received message from 5: Accept Response: Proposal[N-0, I-1, v0]
+System shutting down agents...
+  Process 1-Acceptor received message from None: quit
+Process 1 shutting down
+  Process 2-Acceptor received message from None: quit
+Process 2 shutting down
+  Process 4-Acceptor received message from None: quit
+Process 4 shutting down
+  Process 6-TimedLearner received message from None: quit
+Process 6 shutting down
+  Process 3-Acceptor received message from None: quit
+  Process 0-Proposer received message from None: quit
+Process 3 shutting down
+Process 0 shutting down
+  Process 5-Acceptor received message from None: quit
+Process 5 shutting down
+Process Result Log:
+  6: []
+Logger shutting down
+System terminated.
